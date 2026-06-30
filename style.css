@@ -1,0 +1,32 @@
+div{
+    height: 100px;
+    width: 300px;
+    background-color: blue;
+    border: 4px solid aqua;
+    margin: 20px;
+}
+.highlight{
+    color: red;
+    background-color: greenyellow;
+    font-style:italic ;
+}
+a{
+    font-size: 18px;
+    text-decoration: none;
+
+}
+.changebg{
+     background-color: rgb(228, 133, 133);
+}
+
+button{
+    padding: 10px;
+    background-color: green;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    color: rgb(156, 216, 78);
+}
+button:hover{
+    background-color: rgb(24, 98, 24);
+}
